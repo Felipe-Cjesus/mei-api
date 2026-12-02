@@ -8,10 +8,13 @@ use App\Http\Controllers\DasPaymentController;
 use App\Http\Controllers\AlertController;
 use App\Http\Controllers\ReportController;
 use App\Http\Controllers\EnterpriseController;
+use App\Http\Controllers\HealthController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 use App\Http\Controllers\AuthController;
+
+Route::get('/health', HealthController::class);
 
 Route::get('/users'   , [UserController::class, 'index']);
 
