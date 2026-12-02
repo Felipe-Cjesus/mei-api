@@ -17,3 +17,4 @@ RUN chmod -R 775 storage bootstrap/cache
 EXPOSE 8000
 # Roda migrations automaticamente ao iniciar e sobe o servidor na porta do Render
 CMD php artisan config:clear && php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=${PORT:-8000}
+
